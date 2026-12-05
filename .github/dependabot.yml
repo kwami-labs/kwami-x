@@ -58,6 +58,10 @@ updates:
       # semantic-release 26 needs Node >= 26.13; the release job runs the Node in .node-version.
       - dependency-name: semantic-release
         update-types: ['version-update:semver-major']
+      # web3.js 3 drops the sync v1 API (Keypair.generate, findProgramAddressSync) that this
+      # code and @solana/spl-token 0.4 (peer ^1.95) are built on. Migrate both together.
+      - dependency-name: '@solana/web3.js'
+        update-types: ['version-update:semver-major']
 
   # The vault program. An anchor-lang bump changes the code that custodies user funds, so it
   # gets the `program` scope that .releaserc.cjs always releases on.
