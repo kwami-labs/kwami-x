@@ -39,7 +39,7 @@
   "dependencies": {
     "@noble/curves": "^2.4.0",
     "@noble/hashes": "^2.4.0",
-    "@nuxtjs/color-mode": "^4.1.0",
+    "@nuxtjs/color-mode": "^4.2.0",
     "@pinia/nuxt": "^1.0.3",
     "@solana/spl-token": "^0.4.14",
     "@solana/web3.js": "^1.99.0",
@@ -73,7 +73,7 @@
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "semantic-release": "^25.0.9",
     "typescript": "^5.9.3",
     "vitest": "^5.1.1",
